@@ -1,0 +1,22 @@
+phenotype	weight
+Bicep Tendon Rupture	3.792644
+Amyloid, General	2.593987
+Atrioventricular Block	2.097162
+Glaucoma	2.036769
+Sick Sinus Syndrome	2.003063
+Hepatomegaly	1.923412
+Bundle Branch Block	1.771454
+Autonomic Dysfunction	1.638524
+(Non-ischemic) Cardiomyopathy	1.607952
+Aortic Valve Stenosis	1.435090
+Spinal Stenosis	1.338409
+Carpal Tunnel Syndrome	1.320180
+Atrial Fibrillation	1.284788
+Proteinuria	1.277565
+Paresthesia/Hypoesthesia	1.268897
+Impotence	1.218844
+Heart Failure	1.213546
+Limb Mononeuropathy or unspecified mononeuropathy/polyneuropathy	1.187123
+Incontinence	1.153955
+Cataracts	1.013192
+Chronic Kidney Disease	0.996764
