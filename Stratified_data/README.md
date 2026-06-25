@@ -86,7 +86,7 @@ For this analysis, the `Heart Failure` phenotype was removed from the final phen
 Update the input phenotype matrix:
 
 ```python
-data_file = in_dir + 'file.csv'r3e
+data_file = in_dir + 'file.csv'
 ```
 
 Update the weight files:
