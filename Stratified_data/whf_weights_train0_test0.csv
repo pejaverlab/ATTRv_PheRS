@@ -1,0 +1,20 @@
+feature,weight
+(Non-ischemic) Cardiomyopathy,0.5799667852652727
+"Amyloid, General",1.8156693329897065
+Aortic Valve Stenosis,0.7648497308207235
+Atrial Fibrillation,0.44555841818242625
+Atrioventricular Block,1.2527614656238923
+Autonomic Dysfunction,1.084942732534201
+Bundle Branch Block,1.2098814691425008
+Carpal Tunnel Syndrome,1.0685523163460315
+Cataracts,0.6527548799269887
+Chronic Kidney Disease,0.35430537005996227
+Glaucoma,1.6248548171133188
+Hepatomegaly,1.759553391010775
+Impotence,1.0450712204965087
+Incontinence,0.8009460761690002
+Limb Mononeuropathy or unspecified mononeuropathy/polyneuropathy,0.7770080686709111
+Paresthesia/Hypoesthesia,1.2136093416617442
+Proteinuria,0.8387346370583999
+Sick Sinus Syndrome,1.1917075002139144
+Spinal Stenosis,0.9182318485487746
